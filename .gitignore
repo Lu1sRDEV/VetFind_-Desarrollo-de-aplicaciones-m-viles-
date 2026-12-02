@@ -39,3 +39,7 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# documentos generados (no versionar)
+Manual_Usuario_VetFind.*
+Informe_Flujo_Operativo_VetFind.pdf

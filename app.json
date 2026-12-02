@@ -1,24 +1,46 @@
 {
   "expo": {
-    "name": "mi-proyecto-S12",
-    "slug": "mi-proyecto-S12",
+    "name": "VetFind",
+    "slug": "VetFind",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      "package": "com.vetfind.app",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAJISPE3J0tL5RFYTj6ue3SoNGayyfWOvY"
+        }
+      },
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysPermission": "Allow VetFind to access your location."
+        }
+      ],
+      [
+        "react-native-maps",
+        {
+          "androidGoogleMapsApiKey": "AIzaSyAJISPE3J0tL5RFYTj6ue3SoNGayyfWOvY"
+        }
+      ],
+      "expo-secure-store",
+      "expo-status-bar",
+      "expo-sharing"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6c6d2d1b-1fe6-4256-bbe7-75de4a912244"
+      }
     }
   }
 }
